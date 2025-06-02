@@ -1,3 +1,6 @@
+## GRU: Gated Recurrent Unit  
+*by Dr. Iffat Gheyas*
+
 ![image](https://github.com/user-attachments/assets/c1697c85-a7b3-42b1-97db-1add4acc4532)
 ![image](https://github.com/user-attachments/assets/e417b537-80d3-4ca1-a530-ebf24c2f70b8)
 ![image](https://github.com/user-attachments/assets/415ecee7-79c4-43cf-9002-68f6d679726f)
