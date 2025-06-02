@@ -89,3 +89,40 @@ To regulate how information is stored, updated, and passed through time, the LST
    Controls how much of the updated cell state should be exposed as the hidden state (i.e., the output of the cell).
 
 These gates allow the LSTM to **selectively remember or forget** information across time steps — making it highly effective for modeling long-term dependencies in sequential data.
+
+### 🧠 What Do the Input Gate Inputs Really Mean in Multi-Layer LSTM?
+
+In a multi-layer LSTM, each **LSTM cell** — such as the one at **layer 2, time step 2** (denoted as `l2t2`) — receives two main inputs:
+
+1. The **input vector** \( x_t \), which is the output from the corresponding cell in the **previous layer** (e.g., from cell `l1t2`). For a cell in **layer 1**, this input is the **observed input** at time step \( t \).
+2. The **previous hidden state** \( h_{t-1} \), which comes from the same cell in the **same layer**, but at the **previous time step** (e.g., from cell `l2t1`).
+
+These two sources of input differ based on the layer:
+
+---
+
+#### 🔹 1. Previous Hidden State \( h_{t-1} \)
+
+This comes from the **same layer**, at the **previous time step**.  
+So for a cell at time \( t \) in layer \( l \), the hidden state input is:
+
+\[
+h_{t-1}^{(l)}
+\]
+
+---
+
+#### 🔹 2. Input Vector \( x_t \)
+
+This depends on the current layer:
+
+- **Layer 1**: \( x_t \) is the **original input** to the model — such as raw time series values, sensor data, or CNN-extracted features.
+- **Higher Layers** (Layer 2 and above): \( x_t \) is the **hidden state output** \( h_t \) from the **previous layer**, at the **same time step**:
+
+\[
+x_t^{(l)} = h_t^{(l-1)}
+\]
+
+---
+
+This layer-wise structure allows the LSTM network to extract **progressively deeper temporal features**, while preserving strict **time alignment** across all layers and time steps.
