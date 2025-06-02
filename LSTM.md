@@ -28,4 +28,6 @@ Each **LSTM hidden layer** consists of a sequence of **LSTM cells**, where each 
 ![image](https://github.com/user-attachments/assets/2337ee3f-726f-46c6-a6ca-46cae2a4cd64)
 ![image](https://github.com/user-attachments/assets/d2948feb-1f84-4ca2-98f0-d989b1eeed80)
 ![image](https://github.com/user-attachments/assets/e703cbb4-708b-4069-833b-4fe5c3fa3592)
+![image](https://github.com/user-attachments/assets/97e4831b-45c3-4ec2-8bf4-6c78f063d427)
+![image](https://github.com/user-attachments/assets/0e24872c-da5f-4070-ac6f-38050f82628a)
 
