@@ -1,4 +1,6 @@
 ## LSTM: Long Short-Term Memory Network
+*by Dr. Iffat Gheyas*
+
 
 A **Long Short-Term Memory (LSTM)** network is a type of deep neural network that extracts **temporal features** from sequential input data. LSTM networks are especially designed to capture both **short-term** and **long-term dependencies** in time-series, speech, or sequential signals.
 
