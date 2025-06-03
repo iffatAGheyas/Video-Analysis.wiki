@@ -39,3 +39,32 @@ Reduce the **spatial dimensions** of feature maps while retaining important feat
 - Provide translation invariance  
 - Help control overfitting
 
+### [6. 🔹 Dropout Layers (Optional)](Dropout-Layers)
+
+Randomly **"drops out"** a fraction of neurons during training to:
+
+- Prevent overfitting  
+- Encourage redundancy and robustness  
+
+🧠 **Typically applied after pooling or dense layers.**
+
+### [7. 🔹 Flatten Layer](Flatten-Layer)
+
+Converts **multi-dimensional feature maps** into a **1D vector** to prepare input for the dense (fully connected) layers.
+
+### [8. 🔹 Fully Connected (Dense) Layers](Fully-Connected-Layers)
+
+These act as the **final classifier or regressor**. They take the high-level extracted features and perform the **final decision-making**.
+
+🧮 **Final layer often uses**:
+- Softmax for classification  
+- Linear for regression
+
+### [9. 🔹 Output Layer](Output-Layer)
+
+Produces the **final result** of the model.
+
+📦 **Output shape depends on the task**:
+
+- **Classification**: e.g., 10 classes → shape = `(10,)`  
+- **Regression**: e.g., 1 target → shape = `(1,)`
