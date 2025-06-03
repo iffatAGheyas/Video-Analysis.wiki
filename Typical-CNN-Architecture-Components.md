@@ -10,3 +10,8 @@
 
 Convolutional layers apply **learnable filters (kernels)** to detect local patterns such as **edges**, **textures**, or **temporal changes** in the input data.  
 Each filter produces a **feature map** by performing a [convolution operation](Convolution-Operation), which slides the filter over the input and computes localized activations.
+
+### [3. 🔹 Activation Layers](Activation-Layers)
+
+Apply a **non-linear function** (commonly **ReLU**) to the output of the convolution to enable the model to learn complex, non-linear patterns.
+
