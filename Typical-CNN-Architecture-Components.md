@@ -26,3 +26,16 @@ Normalizes the **activations across the mini-batch**, helping to:
 🧠 **Typically applied after convolution and before activation**:
 
 ![image](https://github.com/user-attachments/assets/62464309-4284-4505-8011-ee822fcfa1a7)
+### [5. 🔹 Pooling (Downsampling) Layers](Pooling-Layers)
+
+Reduce the **spatial dimensions** of feature maps while retaining important features.
+
+🛠️ **Common types**:
+- Max Pooling  
+- Average Pooling
+
+📌 **Purpose**:
+- Reduce computation  
+- Provide translation invariance  
+- Help control overfitting
+
