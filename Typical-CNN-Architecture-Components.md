@@ -3,8 +3,8 @@
  By Dr Iffat Gheyas
 </div>
 
-![image](https://github.com/user-attachments/assets/80b776db-aba0-4468-a049-072e101f5b66)
-![image](https://github.com/user-attachments/assets/6d561495-0968-42a2-87c0-1f0c352163c8)
+![image](https://github.com/user-attachments/assets/0b3ccc5c-58e8-49ce-95a8-aa01e388cd1b)
+
 
 ### 2. 🔹 Convolutional Layers
 
