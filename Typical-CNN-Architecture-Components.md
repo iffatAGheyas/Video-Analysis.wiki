@@ -68,3 +68,19 @@ Produces the **final result** of the model.
 
 - **Classification**: e.g., 10 classes → shape = `(10,)`  
 - **Regression**: e.g., 1 target → shape = `(1,)`
+
+![image](https://github.com/user-attachments/assets/4b4be101-6feb-4b5b-a48b-523680a13003)
+
+![image](https://github.com/user-attachments/assets/fdc3a2ee-d52a-49a0-b4f8-4edc1079ff0a)
+
+![image](https://github.com/user-attachments/assets/26dbe7ef-be4a-4f30-9b58-d448873a8dea)
+
+![image](https://github.com/user-attachments/assets/861c8e6a-94f1-4b72-ae8d-30dad3ae1d17)
+
+![image](https://github.com/user-attachments/assets/6e7c7333-64ec-418f-b227-4b8c8030c349)
+
+![image](https://github.com/user-attachments/assets/32e0e5f1-8684-49a3-8028-3636c2e58e0b)
+
+![image](https://github.com/user-attachments/assets/665ea3e4-3242-4798-80f7-fd3fddd2051b)
+
+![image](https://github.com/user-attachments/assets/f79a62e8-d4cd-416d-b305-fbd6c957702d)
