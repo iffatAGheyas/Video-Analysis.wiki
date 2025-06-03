@@ -15,3 +15,14 @@ Each filter produces a **feature map** by performing a [convolution operation](C
 
 Apply a **non-linear function** (commonly **ReLU**) to the output of the convolution to enable the model to learn complex, non-linear patterns.
 
+### [4. 🔹 Batch Normalization (Optional but Common)](Batch-Normalization)
+
+Normalizes the **activations across the mini-batch**, helping to:
+
+- ✅ Accelerate training  
+- ✅ Reduce internal covariate shift  
+- ✅ Stabilize learning  
+
+🧠 **Typically applied after convolution and before activation**:
+
+![image](https://github.com/user-attachments/assets/62464309-4284-4505-8011-ee822fcfa1a7)
