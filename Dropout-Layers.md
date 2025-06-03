@@ -7,4 +7,3 @@
 
 ![image](https://github.com/user-attachments/assets/9c94431b-04ba-4113-99bc-394edb219b9a)
 
-![image](https://github.com/user-attachments/assets/19af2d5b-5cab-468a-86ad-b4b62f008190)
