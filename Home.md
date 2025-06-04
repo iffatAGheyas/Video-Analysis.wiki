@@ -18,7 +18,7 @@ Video analysis often requires extracting both **spatial** and **temporal** featu
 
 - Uses a combination of:
   - [2D Convolutional Neural Networks (CNN)](./CNN:-Convolutional-Neural-Networks)
-  - [Long Short-Term Memory Networks (LSTM)](./LSTM: Long Short‐Term Memory Network)
+  - [Long Short-Term Memory Networks (LSTM)](LSTM: Long Short‐Term Memory Network)
 - CNN handles spatial features per frame, while LSTM captures temporal patterns across frames.
 
 ✅ Useful for action recognition, gesture detection, and video classification.
